@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      text { font-family: 'Courier New', Courier, monospace; }
+    </style>
+    <marker id="w" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L10,3.5 z" fill="#ffffff"/>
+    </marker>
+    <marker id="c" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L10,3.5 z" fill="#4fc3f7"/>
+    </marker>
+    <marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L10,3.5 z" fill="#556677"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0b1220"/>
+
+  <!-- ═══ TITLE BLOCK ═══ -->
+  <text x="60" y="62" font-family="'Courier New', monospace" font-size="36" font-weight="bold" fill="#ffffff" letter-spacing="1">The Universal Hypothesis Loop</text>
+  <text x="60" y="90" font-family="'Courier New', monospace" font-size="16" fill="#6688aa">same structure · every task · configured by prompt</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="104" x2="1140" y2="104" stroke="#1e3050" stroke-width="1.5"/>
+
+  <!-- ═══ TOP DIAMOND — outer loop ═══ -->
+  <polygon points="600,118  760,152  600,186  440,152" fill="#0d1a2a" stroke="#4fc3f7" stroke-width="2"/>
+  <text x="480" y="147" font-family="'Courier New', monospace" font-size="15" fill="#ccd6f6">all hypotheses rejected?</text>
+  <text x="492" y="167" font-family="'Courier New', monospace" font-size="15" fill="#ccd6f6">pivot · new data → OBSERVE</text>
+
+  <!-- Outer left arrow → OBSERVE -->
+  <path d="M440,152 L96,152 L96,268" stroke="#334455" stroke-width="1.8" fill="none" stroke-dasharray="7,4" marker-end="url(#g)"/>
+  <text x="100" y="146" font-family="'Courier New', monospace" font-size="12" fill="#445566" font-style="italic">outer loop</text>
+
+  <!-- Outer right arrow (from CONCLUDE) -->
+  <path d="M760,152 L1104,152 L1104,268" stroke="#334455" stroke-width="1.8" fill="none" stroke-dasharray="7,4" marker-end="url(#g)"/>
+  <text x="940" y="146" font-family="'Courier New', monospace" font-size="12" fill="#445566" font-style="italic">from CONCLUDE</text>
+
+  <!-- ═══ FOUR STAGE BOXES ═══ -->
+
+  <!-- OBSERVE -->
+  <rect x="50" y="268" width="208" height="72" rx="6" fill="#0d1a2a" stroke="#ffffff" stroke-width="2.2"/>
+  <text x="72" y="308" font-family="'Courier New', monospace" font-size="19" font-weight="bold" fill="#ffffff" letter-spacing="2">OBSERVE</text>
+  <text x="54" y="358" font-family="'Courier New', monospace" font-size="13" fill="#7899bb">Collect inputs.</text>
+  <text x="54" y="375" font-family="'Courier New', monospace" font-size="13" fill="#7899bb">Map the problem.</text>
+
+  <!-- → -->
+  <path d="M258,304 L310,304" stroke="#ffffff" stroke-width="2.2" fill="none" marker-end="url(#w)"/>
+
+  <!-- HYPOTHESIZE -->
+  <rect x="316" y="268" width="232" height="72" rx="6" fill="#0d1a2a" stroke="#ffffff" stroke-width="2.2"/>
+  <text x="328" y="308" font-family="'Courier New', monospace" font-size="19" font-weight="bold" fill="#ffffff" letter-spacing="1">HYPOTHESIZE</text>
+  <text x="320" y="358" font-family="'Courier New', monospace" font-size="13" fill="#7899bb">List 3–5 theories</text>
+  <text x="320" y="375" font-family="'Courier New', monospace" font-size="13" fill="#7899bb">+ signals for each.</text>
+
+  <!-- → -->
+  <path d="M548,304 L598,304" stroke="#ffffff" stroke-width="2.2" fill="none" marker-end="url(#w)"/>
+
+  <!-- ACT (highlighted) -->
+  <rect x="604" y="268" width="168" height="72" rx="6" fill="#0d1a2a" stroke="#ffd166" stroke-width="2.5"/>
+  <text x="648" y="302" font-family="'Courier New', monospace" font-size="22" font-weight="bold" fill="#ffd166" letter-spacing="2">ACT</text>
+  <text x="608" y="358" font-family="'Courier New', monospace" font-size="15" font-weight="bold" fill="#ffd166">FALSIFY.</text>
+  <text x="608" y="375" font-family="'Courier New', monospace" font-size="13" fill="#7899bb">Don't confirm.</text>
+
+  <!-- → -->
+  <path d="M772,304 L822,304" stroke="#ffffff" stroke-width="2.2" fill="none" marker-end="url(#w)"/>
+
+  <!-- CONCLUDE -->
+  <rect x="828" y="268" width="224" height="72" rx="6" fill="#0d1a2a" stroke="#ffffff" stroke-width="2.2"/>
+  <text x="842" y="308" font-family="'Courier New', monospace" font-size="19" font-weight="bold" fill="#ffffff" letter-spacing="1">CONCLUDE</text>
+  <text x="832" y="358" font-family="'Courier New', monospace" font-size="13" fill="#7899bb">Confirmed → output.</text>
+  <text x="832" y="375" font-family="'Courier New', monospace" font-size="13" fill="#7899bb">Deliver. Log. Repeat.</text>
+
+  <!-- ═══ INNER DIAMOND — rejected ═══ -->
+  <polygon points="688,440  778,466  688,492  598,466" fill="#0d1a2a" stroke="#ffd166" stroke-width="2"/>
+  <text x="618" y="461" font-family="'Courier New', monospace" font-size="14" fill="#ffd166">hypothesis</text>
+  <text x="622" y="479" font-family="'Courier New', monospace" font-size="14" fill="#ffd166">rejected?</text>
+
+  <!-- ACT down to inner diamond -->
+  <path d="M688,340 L688,440" stroke="#556677" stroke-width="1.8" fill="none" stroke-dasharray="6,3" marker-end="url(#g)"/>
+
+  <!-- Inner loop: diamond left → back to HYPOTHESIZE -->
+  <path d="M598,466 L432,466 L432,340" stroke="#4fc3f7" stroke-width="2" fill="none" stroke-dasharray="6,3" marker-end="url(#c)"/>
+  <text x="436" y="490" font-family="'Courier New', monospace" font-size="12" fill="#4fc3f7" font-style="italic">inner loop: next hypothesis</text>
+
+  <!-- CONCLUDE → outer diamond (right upward) -->
+  <path d="M1104,268 L1104,152" stroke="#334455" stroke-width="1.8" fill="none" stroke-dasharray="7,4" marker-end="url(#g)"/>
+
+  <!-- ═══ RULE BAR ═══ -->
+  <line x1="60" y1="520" x2="1140" y2="520" stroke="#1e3050" stroke-width="1.5"/>
+  <text x="60" y="548" font-family="'Courier New', monospace" font-size="14" fill="#556677">key rule →</text>
+  <text x="178" y="548" font-family="'Courier New', monospace" font-size="16" font-weight="bold" fill="#ffd166">FALSIFY, don't confirm.</text>
+  <text x="500" y="548" font-family="'Courier New', monospace" font-size="14" fill="#445566">one test per cycle · log every rejected hypothesis</text>
+
+  <!-- ═══ INSTANCES ═══ -->
+  <line x1="60" y1="568" x2="1140" y2="568" stroke="#141f30" stroke-width="1"/>
+  <text x="60" y="590" font-family="'Courier New', monospace" font-size="13" fill="#334455">instances →</text>
+  <text x="178" y="590" font-family="'Courier New', monospace" font-size="13" fill="#4fc3f7">fraud · funding · osint · hiring · [your task].md</text>
+
+  <!-- ═══ HANDLE + LOG LINE ═══ -->
+  <line x1="60" y1="608" x2="1140" y2="608" stroke="#141f30" stroke-width="1"/>
+  <text x="60" y="636" font-family="'Courier New', monospace" font-size="15" font-weight="bold" fill="#4fc3f7">@johnaselton</text>
+  <text x="208" y="636" font-family="'Courier New', monospace" font-size="13" fill="#334455">· AI operator · fraud detection · defense genomics</text>
+  <text x="856" y="636" font-family="'Courier New', monospace" font-size="13" fill="#223344">log → [task].md</text>
+
+</svg>

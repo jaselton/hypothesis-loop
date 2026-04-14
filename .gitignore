@@ -1,0 +1,39 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Sensitive data
+*CONFIDENTIAL*
+*PROPRIETARY*
+*SENSITIVE*
+*.secret
+*.private
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+scratch/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log
+
+# Build artifacts
+dist/
+build/
